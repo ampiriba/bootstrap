@@ -119,6 +119,13 @@
         transform: scale(1.03);
         filter: contrast(1.1);
       }
+
+      .modal-acciones {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
     </style>
     <title>División de Homicidio - WEB TP#3</title>
   </head>
@@ -370,15 +377,26 @@
         <h4 class="modal-title">Acceso a la Novela Gráfica</h4>
         <p class="modal-text">¿Listo para resolver el homicidio de Victor Vance?</p>
         <p>Puedes iniciar la experiencia interactiva desde el enlace al proyecto o ejecutar el sketch de p5.js.</p>
-        <a
-          href="https://github.com/agusponcethea-jpg/TP-final-grupo/tree/main/tpfinalparte1"
-          target="_blank"
-          rel="noopener"
-          class="paper-btn btn-secondary"
-        >
-          Iniciar aventura
-        </a>
-        <label class="paper-btn" for="modal-juego">Volver</label>
+        <div class="modal-acciones">
+          <a
+            href="https://github.com/agusponcethea-jpg/TP-final-grupo/tree/main/tpfinalparte1"
+            target="_blank"
+            rel="noopener"
+            class="paper-btn btn-secondary"
+          >
+            Iniciar aventura
+          </a>
+          <!-- Reemplazar el href="#" por la ruta o enlace del minijuego -->
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener"
+            class="paper-btn btn-secondary"
+          >
+            Minijuego
+          </a>
+          <label class="paper-btn" for="modal-juego">Volver</label>
+        </div>
       </div>
     </div>
   </body>
