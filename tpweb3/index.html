@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+        background-color: #000000;
+      }
+
+      body,
+      .paper,
+      .paper.container,
+      .card,
+      .card-body,
+      .modal-body,
+      nav,
+      .collapsible-body {
+        background-color: #000000 !important;
+        color: #f0f0f0 !important;
+        box-shadow: none !important;
+      }
+
+      body, p, span, button, label, a, li {
+        font-family: 'Lora', serif;
+      }
+
+      h1, h2, h3, h4, h5, .text-lead, .subtitulo-arte {
+        font-family: 'Special Elite', cursive;
+        letter-spacing: 1px;
+        color: #ffffff !important;
+      }
+
+      .subtitulo-arte {
+        font-size: 1.25rem;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+        text-decoration: underline;
+        text-underline-offset: 6px;
+      }
+
+      a {
+        color: #e0e0e0;
+      }
+
+      a:hover {
+        color: #ffffff;
+      }
+
+      .card,
+      .collapsible,
+      .modal-body,
+      nav.border,
+      .paper-btn {
+        border-color: #555555 !important;
+      }
+
+      .paper-btn {
+        background-color: #111111 !important;
+        color: #ffffff !important;
+      }
+
+      .paper-btn:hover {
+        background-color: #242424 !important;
+        color: #ffffff !important;
+      }
+
+      section {
+        scroll-margin-top: 90px;
+        padding-bottom: 2rem;
+        border-bottom: 1px dashed #444;
+        margin-bottom: 2.5rem;
+      }
+
+      section:last-of-type {
+        border-bottom: none;
+      }
+
+      .subseccion-equipo {
+        padding-top: 0.5rem;
+      }
+
+      .expediente-card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        height: 100%;
+      }
+
+      .expediente-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .expediente-card .card-title {
+        font-size: 1rem;
+        line-height: 1.3;
+        overflow-wrap: break-word;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
+
+      .gallery-img {
+        transition: transform 0.25s ease, filter 0.25s ease;
+        cursor: pointer;
+      }
+
+      .gallery-img:hover {
+        transform: scale(1.03);
+        filter: contrast(1.1);
+      }
+    </style>
+    <title>División de Homicidio - WEB TP#3</title>
+  </head>
+
+  <body>
+    <nav class="border fixed split-nav">
+      <div class="nav-brand">
+      </div>
+      <div class="collapsible">
+        <input id="collapsible1" type="checkbox" name="collapsible1" />
+        <label for="collapsible1">
+          <div class="bar1"></div>
+          <div class="bar2"></div>
+          <div class="bar3"></div>
+        </label>
+        <div class="collapsible-body">
+          <ul class="inline">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#arte">Arte y Equipo</a></li>
+            <li><a href="#sospechosos">Sospechosos</a></li>
+            <li><a href="#programacion">Programación</a></li>
+            <li>
+              <a
+                href="https://github.com/agusponcethea-jpg/pmiw/tree/tpfinalparte2"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="paper container margin-top-large" style="padding-top: 4rem;">
+      
+      <section id="inicio">
+        <div class="card margin-bottom-large">
+          <div class="card-body">
+            <img src="img/pantalla0.png" alt="Portada División de Homicidio" />
+            <div class="text-center margin-top">
+              <p class="text-muted">Archivo confidencial — Caso Familia Vance</p>
+              <h5 class="card-subtitle">¡Descubre el misterio!</h5>
+              <p class="card-text">
+                Asume el rol de detective en primera persona, analiza las pruebas y descubre quién está detrás del crimen.
+              </p>
+              <label class="paper-btn btn-secondary" for="modal-juego">¡Juega ahora!</label>
+              <a href="#sospechosos" class="paper-btn">Ver expedientes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="subseccion-equipo">
+          <div class="row">
+            <div class="md-6 sm-12 col">
+              <h3>Equipo principal</h3>
+
+              <div class="collapsible">
+                <input id="collapsible2" type="checkbox" name="collapsible2" />
+                <label for="collapsible2">Primer integrante</label>
+                <div class="collapsible-body">
+                  <span>Agustina Ponce — Legajo: <u style="text-underline-offset: 4px;">125662/5</u></span>
+                </div>
+              </div>
+
+              <div class="collapsible">
+                <input id="collapsible3" type="checkbox" name="collapsible3" />
+                <label for="collapsible3">Segundo integrante</label>
+                <div class="collapsible-body">
+                  <span>Amparo Ribeiro Aguila — Legajo: <u style="text-underline-offset: 4px;">127017/9</u></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="md-6 sm-12 col">
+              <h3>Ficha del Caso</h3>
+              <p>Haz clic para abrir la nota introductoria del equipo:</p>
+              <label class="paper-btn" for="modal-1">Abrir nota</label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="arte">
+        <div class="row">
+          <div class="sm-12 col">
+            <article class="article">
+              <h2 class="article-title">01. Parte Artística</h2>
+
+              <img src="img/moodboard.png" alt="Moodboard de inspiración" />
+              <h3 class="subtitulo-arte">Moodboard y Estética</h3>
+              <p>
+                Para comenzar este proyecto decidimos armar un moodboard de ideas en Canva. Aunque al principio no teníamos una idea concreta, pronto definimos que debía tener una estética oscura basada en blancos, negros y distintos grises: una paleta monocromática, sumando como acento algunos colores quebrados que aportaran una estética de papel. También nos inspiramos en el estilo de Tim Burton, ya que encajaba muy bien con la temática detectivesca.
+              </p>
+              <p>
+                <a href="https://canva.link/48uhglsqyrlfniu" target="_blank" rel="noopener" class="paper-btn btn-small">
+                  Ver Moodboard en Canva
+                </a>
+              </p>
+              <p>
+                En este espacio realizamos pruebas visuales y diseñamos varias de las pantallas que luego utilizamos tanto en la novela gráfica como en el minijuego.
+              </p>
+
+              <h3 class="subtitulo-arte">Flowchart Narrativo</h3>
+              <p>
+                Para organizar la historia creamos un Flowchart donde definíamos qué pantallas debían aparecer según las elecciones realizadas dentro del relato. Previamente elaboramos un documento con los bocetos de la trama hasta definir la versión final.
+              </p>
+              <div class="margin-bottom">
+                <img src="img/flowchart-programacion.png" alt="Flowchart de programación" />
+              </div>
+              <p>
+                <a
+                  href="https://www.figma.com/board/eYgZ009MDRseRSRzTLW79h/Flowchart---Programaci%C3%B3n--historia-interactiva?node-id=0-1&p=f&t=qwFw8hq7UHuzXaBj-0"
+                  target="_blank"
+                  rel="noopener"
+                  class="paper-btn btn-small"
+                >
+                  Ver Flowchart en Figma
+                </a>
+              </p>
+
+              <p>
+                Luego pasamos a la creación de los personajes apoyándonos en herramientas de personalización (dejando los créditos correspondientes a sus autores), adaptando cada diseño a la atmósfera noir del proyecto.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="sospechosos">
+        <h2>02. Expedientes y Escenarios</h2>
+        <p>
+          Al tratarse de una aventura en primera persona, deberás interrogar a los involucrados y cruzar las pistas encontradas en la escena del crimen.
+        </p>
+
+        <div class="row">
+          <div class="md-3 sm-6 col margin-bottom">
+            <div class="card expediente-card">
+              <div class="card-body">
+                <h4 class="card-title margin-top-small">Victor Vance</h4>
+                <p class="card-text">
+                  Investigado por lavado de dinero y en conflicto financiero con su socio.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md-3 sm-6 col margin-bottom">
+            <div class="card expediente-card">
+              <div class="card-body">
+                <h4 class="card-title margin-top-small">Elena Vance</h4>
+                <p class="card-text">
+                  Hija de la víctima y única heredera de la fortuna familiar.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md-3 sm-6 col margin-bottom">
+            <div class="card expediente-card">
+              <div class="card-body">
+                <h4 class="card-title margin-top-small">El Mayordomo</h4>
+                <p class="card-text">
+                  Figura reservada con convivencia diaria junto a la familia Vance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md-3 sm-6 col margin-bottom">
+            <div class="card expediente-card">
+              <div class="card-body">
+                <h4 class="card-title margin-top-small">Bruno Meyer</h4>
+                <p class="card-text">
+                  Socio comercial y denunciante tras una contrariedad económica con Vance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subtitulo-arte">Escenarios del Caso</h3>
+        <p>Algunas de las locaciones investigables dentro de la novela gráfica:</p>
+        <div class="row">
+          <div class="md-4 sm-12 col margin-bottom-small">
+            <img class="gallery-img" src="img/pantalla1.png" alt="Escenario 1" />
+          </div>
+          <div class="md-4 sm-12 col margin-bottom-small">
+            <img class="gallery-img" src="img/pantalla2.png" alt="Escenario 2" />
+          </div>
+          <div class="md-4 sm-12 col margin-bottom-small">
+            <img class="gallery-img" src="img/pantalla3.png" alt="Escenario 3" />
+          </div>
+        </div>
+      </section>
+
+      <section id="programacion">
+        <h2>03. Desarrollo y Programación</h2>
+
+        <div class="row margin-top">
+          <div class="md-6 sm-12 col">
+            <h3 class="subtitulo-arte">Lógica de la Aventura Gráfica</h3>
+            <p>
+              La programación de nuestra aventura gráfica se estructuró mediante variables de estado (fondo, finales, marco, sonido, créditos y pantallas). En la función <code>preload()</code> cargamos todas las imágenes y recursos sonoros, gestionando el flujo desde la pantalla 0 (portada) hasta la 16 (finales alternativos).
+            </p>
+            <p>
+              Para los diálogos utilizamos variables individuales que permiten avanzar el texto mediante clics sin necesidad de recargar el fondo. La interactividad se resolvió mediante las funciones <code>dibujarBoton()</code>, <code>ejecutarBoton()</code> y <code>clicEn()</code> (para el cambio visual al pasar el cursor), controladas desde <code>mousePressed()</code>.
+            </p>
+          </div>
+
+          <div class="md-6 sm-12 col">
+            <img src="img/pantalla4.png" alt="Captura de pantalla de la aventura gráfica" />
+            <img src="img/pantalla5.png" alt="Segunda captura de pantalla de la aventura gráfica" class="margin-top" />
+          </div>
+        </div>
+
+        <div class="card margin-top">
+          <div class="card-body">
+            <h4 class="card-title">Optimización y Correcciones</h4>
+            <p class="card-text">
+              En la etapa de revisión refactorizamos el sistema de botones organizándolos dentro de un <strong>array</strong> que almacena texto, tamaño, posición y acción asociada. Mantuvimos la detección por hover mediante <code>clicEn()</code> y centralizamos la navegación en <code>mousePressed()</code> para lograr un código más limpio y escalable.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="text-center margin-top-large">
+        <p>División de Homicidio — Trabajo Práctico Web #3</p>
+      </footer>
+    </div>
+
+    <input class="modal-state" id="modal-1" type="checkbox" />
+    <div class="modal">
+      <label class="modal-bg" for="modal-1"></label>
+      <div class="modal-body">
+        <label class="btn-close" for="modal-1">X</label>
+        <h4 class="modal-title">Del equipo, para vos:</h4>
+        <p class="modal-text">¡Bienvenido/a a nuestro trabajo final!</p>
+        <p>Explora las secciones para conocer el proceso artístico, los sospechosos y la arquitectura de código detrás de <em>División de Homicidio</em>.</p>
+      </div>
+    </div>
+
+    <input class="modal-state" id="modal-juego" type="checkbox" />
+    <div class="modal">
+      <label class="modal-bg" for="modal-juego"></label>
+      <div class="modal-body">
+        <label class="btn-close" for="modal-juego">X</label>
+        <h4 class="modal-title">Acceso a la Novela Gráfica</h4>
+        <p class="modal-text">¿Listo para resolver el homicidio de Victor Vance?</p>
+        <p>Puedes iniciar la experiencia interactiva desde el enlace al proyecto o ejecutar el sketch de p5.js.</p>
+        <a
+          href="https://github.com/agusponcethea-jpg/TP-final-grupo/tree/main/tpfinalparte1"
+          target="_blank"
+          rel="noopener"
+          class="paper-btn btn-secondary"
+        >
+          Iniciar aventura
+        </a>
+        <label class="paper-btn" for="modal-juego">Volver</label>
+      </div>
+    </div>
+  </body>
+</html>
