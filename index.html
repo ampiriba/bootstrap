@@ -78,6 +78,23 @@
         color: #ffffff !important;
       }
 
+      .btn-destacado {
+        border-color: #ffffff !important;
+        background-color: #1c1c1c !important;
+      }
+
+      .btn-destacado:hover {
+        background-color: #333333 !important;
+      }
+
+      .accesos-directos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+        margin-top: 1.2rem;
+      }
+
       section {
         scroll-margin-top: 90px;
         padding-bottom: 2rem;
@@ -133,6 +150,9 @@
   <body>
     <nav class="border fixed split-nav">
       <div class="nav-brand">
+        <a href="#inicio" style="text-decoration: none; font-family: 'Special Elite', cursive;">
+          División de Homicidio
+        </a>
       </div>
       <div class="collapsible">
         <input id="collapsible1" type="checkbox" name="collapsible1" />
@@ -147,15 +167,6 @@
             <li><a href="#arte">Arte y Equipo</a></li>
             <li><a href="#sospechosos">Sospechosos</a></li>
             <li><a href="#programacion">Programación</a></li>
-            <li>
-              <a
-                href="https://github.com/agusponcethea-jpg/pmiw/tree/tpfinalparte2"
-                target="_blank"
-                rel="noopener"
-              >
-                GitHub
-              </a>
-            </li>
           </ul>
         </div>
       </div>
@@ -173,8 +184,27 @@
               <p class="card-text">
                 Asume el rol de detective en primera persona, analiza las pruebas y descubre quién está detrás del crimen.
               </p>
-              <label class="paper-btn btn-secondary" for="modal-juego">¡Juega ahora!</label>
-              <a href="#sospechosos" class="paper-btn">Ver expedientes</a>
+
+              <!-- ACCESOS DIRECTOS PRINCIPALES A LAS APPS EN P5.JS -->
+              <div class="accesos-directos">
+                <a
+                  href="https://agusponcethea-jpg.github.io/TP-final-grupo/tpfinalparte1/"
+                  target="_blank"
+                  rel="noopener"
+                  class="paper-btn btn-secondary btn-destacado"
+                >
+                  ▶ Jugar Aventura Gráfica
+                </a>
+                <a
+                  href="https://agusponcethea-jpg.github.io/pmiw/"
+                  target="_blank"
+                  rel="noopener"
+                  class="paper-btn btn-secondary btn-destacado"
+                >
+                  ▶ Jugar Minijuego
+                </a>
+                <a href="#sospechosos" class="paper-btn">Ver expedientes</a>
+              </div>
             </div>
           </div>
         </div>
@@ -349,6 +379,32 @@
             <p class="card-text">
               En la etapa de revisión refactorizamos el sistema de botones organizándolos dentro de un <strong>array</strong> que almacena texto, tamaño, posición y acción asociada. Mantuvimos la detección por hover mediante <code>clicEn()</code> y centralizamos la navegación en <code>mousePressed()</code> para lograr un código más limpio y escalable.
             </p>
+            <div class="modal-acciones">
+              <a
+                href="https://agusponcethea-jpg.github.io/TP-final-grupo/tpfinalparte1/"
+                target="_blank"
+                rel="noopener"
+                class="paper-btn btn-small"
+              >
+                Abrir Aventura Gráfica (p5.js)
+              </a>
+              <a
+                href="https://agusponcethea-jpg.github.io/pmiw/"
+                target="_blank"
+                rel="noopener"
+                class="paper-btn btn-small"
+              >
+                Abrir Minijuego (p5.js)
+              </a>
+              <a
+                href="https://github.com/agusponcethea-jpg/TP-final-grupo"
+                target="_blank"
+                rel="noopener"
+                class="paper-btn btn-small"
+              >
+                Ver código en GitHub
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -366,35 +422,6 @@
         <h4 class="modal-title">Del equipo, para vos:</h4>
         <p class="modal-text">¡Bienvenido/a a nuestro trabajo final!</p>
         <p>Explora las secciones para conocer el proceso artístico, los sospechosos y la arquitectura de código detrás de <em>División de Homicidio</em>.</p>
-      </div>
-    </div>
-
-    <input class="modal-state" id="modal-juego" type="checkbox" />
-    <div class="modal">
-      <label class="modal-bg" for="modal-juego"></label>
-      <div class="modal-body">
-        <label class="btn-close" for="modal-juego">X</label>
-        <h4 class="modal-title">Acceso a la Novela Gráfica</h4>
-        <p class="modal-text">¿Listo para resolver el homicidio de Victor Vance?</p>
-        <p>Puedes iniciar la experiencia interactiva desde el enlace al proyecto o ejecutar el sketch de p5.js.</p>
-        <div class="modal-acciones">
-          <a
-            href="https://github.com/agusponcethea-jpg/TP-final-grupo/tree/main/tpfinalparte1"
-            target="_blank"
-            rel="noopener"
-            class="paper-btn btn-secondary"
-          >
-            Iniciar aventura
-          </a>
-          <a
-            href="#"
-            target="_blank"
-            rel="noopener"
-            class="paper-btn btn-secondary"
-          >
-            Minijuego
-          </a>
-        </div>
       </div>
     </div>
   </body>
